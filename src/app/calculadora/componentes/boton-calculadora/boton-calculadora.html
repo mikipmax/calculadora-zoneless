@@ -1,0 +1,6 @@
+<button [class.is-comando-estilo]="esCambioColor()"
+        [class.is-presionado]="botonPresionado()"
+        (click)="setearBoton()"
+        #boton>
+  <ng-content/>
+</button>

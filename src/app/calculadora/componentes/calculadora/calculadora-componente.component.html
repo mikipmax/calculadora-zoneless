@@ -1,0 +1,42 @@
+<div class="w-screen h-40 bg-gradient-to-b from-gray-800 to-gray-700 flex
+ items-end text-right" style="max-width: 300px">
+  <div class="w-full py-5 px-6 text-6xl text-white font-thin">
+    @if (subResultado() !== '0') {
+      <span class="text-4xl">{{ subResultado() }} {{ ultimaOperador() }}</span>
+    }
+    <br/>
+    <span>{{ resultado() }}</span>
+  </div>
+</div>
+<div class="w-full bg-gradient-to-b from-indigo-400 to-indigo-500">
+  <div class="flex w-full">
+    <boton-calculadora (presionado)="manejarBoton($event)">C</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">+/-</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">%</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)" [esCambioColor]="true">÷</boton-calculadora>
+  </div>
+  <div class="flex w-full">
+    <boton-calculadora (presionado)="manejarBoton($event)">7</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">8</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">9</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)" [esCambioColor]="true">x</boton-calculadora>
+  </div>
+  <div class="flex w-full">
+    <boton-calculadora (presionado)="manejarBoton($event)">4</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">5</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">6</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)" [esCambioColor]="true">-</boton-calculadora>
+  </div>
+  <div class="flex w-full">
+    <boton-calculadora (presionado)="manejarBoton($event)">1</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">2</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">3</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)" [esCambioColor]="true">+</boton-calculadora>
+  </div>
+  <div class="flex w-full">
+    <boton-calculadora (presionado)="manejarBoton($event)">0</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)">.</boton-calculadora>
+    <boton-calculadora (presionado)="manejarBoton($event)" [esCambioColor]="true" [esDobleTamanio]="true">=</boton-calculadora>
+
+  </div>
+</div>
